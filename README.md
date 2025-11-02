@@ -1,50 +1,60 @@
-# Welcome to your Expo app 👋
+# 🌸 JapCounter: Offline Naam Jap & Mala Tracker
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+![React Native](https://img.shields.io/badge/React%20Native-0.75%2B-blue?logo=react) ![Expo](https://img.shields.io/badge/Expo-SDK%2050+-black?logo=expo) ![License](https://img.shields.io/badge/License-MIT-green)
 
-## Get started
+**JapCounter** is a peaceful and minimal **React Native (Expo)** app designed to help you track your **Naam Japs** and **Mala counts (1 Mala = 108 Japs)** — completely **offline**. All data is saved locally using **AsyncStorage**, so you can focus on your meditation without worrying about internet connectivity.
 
-1. Install dependencies
+---
 
-   ```bash
-   npm install
-   ```
+## 📥 Download & Install
+Head over to the [**Releases Page**](https://github.com/YOUR_USERNAME/JapCounter/releases) to download the latest **.apk** file and install it on your Android device.
 
-2. Start the app
+---
 
-   ```bash
-   npx expo start
-   ```
+## ✨ Features
+- 🔢 **Main Counter (+1):** Tap to increment your Jap count.  
+- 🧘 **Mala Calculation:** Automatically converts 108 Japs = 1 Mala.  
+- 📊 **Statistics Display:** Shows *This Session*, *Total Today*, and *All-Time Total*.  
+- 💾 **Save Session:** Save your current Jap count to history.  
+- 🕒 **History Tracking:** View all saved sessions with date-wise counts.  
+- 📱 **Offline Mode:** Works 100% offline using local storage.  
+- 🎨 **Clean UI:** Uses React Native’s `StyleSheet` for smooth and elegant visuals.  
 
-In the output, you'll find options to open the app in a
+---
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+## 🖼️ Screenshots
+Add your screenshots below once ready:
+<img width="376" height="742" alt="image" src="https://github.com/user-attachments/assets/36108df5-ef74-4657-b4d1-64fa5b2e61e7" />
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
 
-## Get a fresh project
 
-When you're ready, run:
+---
 
+## 👨‍💻 For Developers
+
+### Run Locally
 ```bash
-npm run reset-project
+git clone https://github.com/YOUR_USERNAME/JapCounter.git
+cd JapCounter
+npm install
+npx expo start
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+### Build Your Own APK
+ ```bash
+npx expo login
+eas build -p android --profile preview
+```
+The generated build will appear in your Expo Dashboard
 
-## Learn more
+---
 
-To learn more about developing your project with Expo, look at the following resources:
+## 📄 License
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+This project is licensed under the MIT License — free to use, modify, and share.
 
-## Join the community
+---
 
-Join our community of developers creating universal apps.
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+## 🙏 Made with love and devotion by Mohit Jangra.
+
